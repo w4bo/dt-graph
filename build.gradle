@@ -56,7 +56,7 @@ dependencies {
     implementation 'org.json:json:20250107'
     implementation 'org.locationtech.jts:jts-core:1.20.0'
     implementation 'org.locationtech.jts.io:jts-io-common:1.20.0'
-    implementation 'org.jetbrains.kotlinx:dataframe:1.0.0n'
+    implementation 'org.jetbrains.kotlinx:dataframe:1.0.0'
     implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0"
     implementation "org.openjdk.jol:jol-core:0.17"
     implementation "io.lettuce:lettuce-core:7.9.0.RELEASE"
